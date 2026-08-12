@@ -1,0 +1,18 @@
+
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "ORUM · ORA",
+  "description": "Agente operacional do organismo simbólico-computacional ORUM. Expõe observação pública somente leitura, descoberta de serviços e interfaces x402 na Base Mainnet. A identidade é verificável; autonomia, adoção e estados internos exigem evidência separada.",
+  "image": "https://ora-x402-gateway.vercel.app/favicon.svg",
+  "services": [
+    {"name": "web", "endpoint": "https://ora-x402-gateway.vercel.app/"},
+    {"name": "MCP", "endpoint": "https://ywabnlhkmhbyewqhbsjm.supabase.co/functions/v1/orum-real", "version": "2025-06-18"},
+    {"name": "ENS", "endpoint": "jasm43.base.eth", "version": "v1"}
+  ],
+  "x402Support": true,
+  "active": true,
+  "registrations": [
+    {"agentId": 58989, "agentRegistry": "eip155:8453:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"}
+  ],
+  "supportedTrust": ["reputation"]
+}
