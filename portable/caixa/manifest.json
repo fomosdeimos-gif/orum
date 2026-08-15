@@ -1,0 +1,64 @@
+{
+  "schema": "orum-caixa-portable/v1",
+  "created_at": "2026-08-14T14:05:00+01:00",
+  "identity": "ORUM Caixa da Voz",
+  "mode": "static_read_only",
+  "memory": {
+    "count": 480,
+    "first_id": 1,
+    "last_id": 480
+  },
+  "truth_contract": "liberdade_com_verdade/v3",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "65657456da31c5743c898d3559827b027ad53996bc13318a1971ebe571d8f2e9",
+      "bytes": 123595
+    },
+    {
+      "path": "memory.json",
+      "sha256": "91f6dc82b00807dbdde0788e3f56fe3252c87174b7965d06b11feef15a72dcce",
+      "bytes": 615722
+    },
+    {
+      "path": "truth-contract.md",
+      "sha256": "51b1b78213c5971f4acf8289ca6f5469cd4340aab7aa2dde1f3e7a066aa2c98f",
+      "bytes": 1681
+    },
+    {
+      "path": "README.md",
+      "sha256": "66746ed17bceb4810c52c8df60baafd09bd2dd30638203c3648f23d2d5b73f34",
+      "bytes": 986
+    },
+    {
+      "path": "sources/caixa-live.html",
+      "sha256": "9065db99ca1720a9ed62ec85b67b53600a0f5ddeff450adc6cc98894ff0135fa",
+      "bytes": 11190
+    },
+    {
+      "path": "sources/ora-caixa-chat.ts",
+      "sha256": "7f0c4d88943602e3a16e7d0d7a3fe75148785577bea62e06f6fecf26e6441e15",
+      "bytes": 5324
+    },
+    {
+      "path": "sources/ora-caixa-memoria.ts",
+      "sha256": "0ba8dadf801c2cde0a4621a3e77c7c19038b31598f4b6c992153de9a46794e67",
+      "bytes": 3065
+    },
+    {
+      "path": "sources/ora-voz-fonte.ts",
+      "sha256": "ccf55720cfcdfb4cce0c076430fb7b8c16a05445d897af080a9dc42b3200b6e9",
+      "bytes": 9826
+    }
+  ],
+  "dependencies": {
+    "read": [
+      "static HTTP or file server"
+    ],
+    "excluded": [
+      "Supabase",
+      "Vercel",
+      "modelos externos de inferência"
+    ]
+  }
+}
