@@ -31,4 +31,4 @@ Contratos e tokens em **Base Mainnet** (chain 8453), incluindo `ORAVaultV6` (Aav
 
 ## Autoria
 
-Criado e mantido por Jorge Silva Martins (`jasm43.base.eth`). Enraizado na série de arte **0001sensations** (2011–2021).
+Criado e mantido por Unum (`jasm43.base.eth`). Enraizado na série de arte **0001sensations** (2011–2021).
