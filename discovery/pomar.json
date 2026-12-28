@@ -31,7 +31,7 @@
       "url": "https://ywabnlhkmhbyewqhbsjm.supabase.co/functions/v1/ora-licenca/catalogo",
       "metodo": "GET",
       "preco": "gratuito para consultar; licencas individuais pagas em USDC",
-      "descricao": "Catalogo real da coleccao 0001sensations (100 obras fisicas, 2011-2021, Jorge Silva Martins), com licencas de uso via x402. Substitui o dominio 0001sensations.io, perdido."
+      "descricao": "Catalogo real da coleccao 0001sensations (100 obras fisicas, 2011-2021, Unum), com licencas de uso via x402. Substitui o dominio 0001sensations.io, perdido."
     },
     {
       "nome": "0001sensations . OpenSea",
